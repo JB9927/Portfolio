@@ -1,0 +1,43 @@
+﻿<html lang="en"> 
+    <body>
+
+        <main>
+    <form>  
+        <form action="post" action="https://webdevbasics.net/Scripts/pacific.php"></form>  
+     
+         <label for ="myEmail"> </label> *<E-mail> </E-mail></label>
+         <input type="email" id="myEmail" name="myEmail">
+
+         <label for="myPhone">  *myPhone </label>
+         <input type="tel" id="myPhone" name="myPhone">
+
+         <label for="myaddress"> *Address </label>
+         <input type="addy" id="myaddress" name="myaddress">
+
+         <label for="mybirthday"> *birthday </label>
+         <input type="Birth" id="mybirthday" name="mybirthday">
+
+         <label for ="myEmail">  *E-mail </label>
+         <input type="email" id="myEmail" name="myEmail">
+
+         
+
+        
+
+
+    </form>
+
+    
+
+
+
+        </main>
+    </body>
+
+    <script> 
+        
+    </script>
+
+   <header>
+
+</html>
